@@ -17,7 +17,7 @@ db.init_app(app)
 #REGISTRO DE ROTAS:
 
 app.register_blueprint(app_routes)
-app.register_buleprint(errors)
+app.register_blueprint(errors)
 
 #CIAR O BANCO DE DADOS:
 
